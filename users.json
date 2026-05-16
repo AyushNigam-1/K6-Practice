@@ -1,0 +1,18 @@
+[
+    {
+        "username": "ayush_dev",
+        "role": "admin"
+    },
+    {
+        "username": "test_user_1",
+        "role": "customer"
+    },
+    {
+        "username": "random_bot",
+        "role": "guest"
+    },
+    {
+        "username": "perf_engineer",
+        "role": "admin"
+    }
+]
